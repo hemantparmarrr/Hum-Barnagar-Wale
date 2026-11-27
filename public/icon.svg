@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="saffron" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <!-- Circular Background -->
+  <circle cx="256" cy="256" r="250" fill="url(#bg)"/>
+  
+  <!-- Outer decorative ring -->
+  <circle cx="256" cy="256" r="210" fill="none" stroke="url(#gold)" stroke-width="6" opacity="0.4" stroke-dasharray="12 8"/>
+  <circle cx="256" cy="256" r="190" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.2"/>
+
+  <!-- Center Circular Shield -->
+  <circle cx="256" cy="256" r="160" fill="url(#saffron)" filter="drop-shadow(0 12px 24px rgba(0,0,0,0.35))"/>
+  <circle cx="256" cy="256" r="148" fill="#1e3a8a"/>
+
+  <!-- Devanagari 'ब' lettermark with civic crown -->
+  <text x="256" y="295" font-family="'Noto Sans Devanagari', 'Mukta', 'Hind', sans-serif" font-weight="900" font-size="160" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">ब</text>
+
+  <!-- Small Civic Emblem Stars -->
+  <circle cx="150" cy="170" r="10" fill="url(#gold)"/>
+  <circle cx="362" cy="170" r="10" fill="url(#gold)"/>
+  <circle cx="256" cy="380" r="12" fill="url(#gold)"/>
+</svg>

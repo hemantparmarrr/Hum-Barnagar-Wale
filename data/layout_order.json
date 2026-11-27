@@ -1,0 +1,57 @@
+{
+  "homeSectionOrder": [
+    "hero",
+    "citizen_strip",
+    "stories",
+    "posts_banner",
+    "social_feed",
+    "services_grid"
+  ],
+  "serviceCardsOrder": [
+    "posts",
+    "rentals",
+    "membership",
+    "newspapers",
+    "famous",
+    "avashyakta",
+    "about-sanstha",
+    "transport",
+    "blood",
+    "complaints",
+    "sahyog",
+    "directory",
+    "contacts",
+    "news",
+    "assistance",
+    "jobs",
+    "polls",
+    "volunteers",
+    "lost-found",
+    "notifications"
+  ],
+  "headerNavOrder": [
+    "home",
+    "posts",
+    "membership",
+    "newspapers",
+    "famous",
+    "transport",
+    "avashyakta",
+    "about-sanstha",
+    "complaints",
+    "blood",
+    "sahyog",
+    "directory",
+    "news",
+    "contacts",
+    "polls",
+    "more",
+    "notifications"
+  ],
+  "disabledSections": [
+    "newspapers",
+    "posts"
+  ],
+  "isCustomized": true,
+  "updatedAt": "2026-11-18T06:39:01.448Z"
+}

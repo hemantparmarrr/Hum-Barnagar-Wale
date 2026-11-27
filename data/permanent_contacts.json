@@ -1,0 +1,87 @@
+[
+  {
+    "id": "cnt-1",
+    "organizationName": "थाना बड़नगर (पुलिस स्टेशन)",
+    "department": "गृह विभाग, म.प्र. शासन",
+    "category": "POLICE",
+    "phoneNumber": "07367-222100",
+    "alternatePhone": "112 / 100",
+    "address": "थाना रोड, किला मैदान के पास, बड़नगर",
+    "isAvailable24x7": true,
+    "lastVerifiedAt": "2026-10-20"
+  },
+  {
+    "id": "cnt-2",
+    "organizationName": "सामुदायिक स्वास्थ्य केंद्र (सिविल अस्पताल)",
+    "department": "लोक स्वास्थ्य एवं परिवार कल्याण विभाग",
+    "category": "HOSPITAL",
+    "phoneNumber": "07367-222045",
+    "alternatePhone": "94250XXXXX (ड्यूटी डॉक्टर)",
+    "address": "सिविल लाइन, अस्पताल रोड, बड़नगर",
+    "isAvailable24x7": true,
+    "lastVerifiedAt": "2026-10-22"
+  },
+  {
+    "id": "cnt-3",
+    "organizationName": "108 आपातकालीन एम्बुलेंस सेवा",
+    "department": "स्वास्थ्य विभाग एम्बुलेंस विंग",
+    "category": "AMBULANCE",
+    "phoneNumber": "108",
+    "alternatePhone": "102 (प्रसूति वाहन)",
+    "address": "सिविल अस्पताल परिसर, बड़नगर",
+    "isAvailable24x7": true,
+    "lastVerifiedAt": "2026-10-25"
+  },
+  {
+    "id": "cnt-4",
+    "organizationName": "नगर पालिका परिषद बड़नगर (दमकल / फायर ब्रिगेड)",
+    "department": "अग्निशमन शाखा",
+    "category": "FIRE",
+    "phoneNumber": "101",
+    "alternatePhone": "07367-222033",
+    "address": "नगर पालिका कार्यालय परिसर, बड़नगर",
+    "isAvailable24x7": true,
+    "lastVerifiedAt": "2026-10-15"
+  },
+  {
+    "id": "cnt-5",
+    "organizationName": "मुख्य नगर पालिका अधिकारी (CMO Office)",
+    "department": "नगरीय विकास एवं आवास विभाग",
+    "category": "MUNICIPAL",
+    "phoneNumber": "07367-222033",
+    "address": "नगर पालिका भवन, गांधी चौक के पास, बड़नगर",
+    "isAvailable24x7": false,
+    "lastVerifiedAt": "2026-10-18"
+  },
+  {
+    "id": "cnt-6",
+    "organizationName": "अनुविभागीय अधिकारी राजस्व (SDM Office बड़नगर)",
+    "department": "राजस्व प्रशासन, उज्जैन जिला",
+    "category": "ADMINISTRATION",
+    "phoneNumber": "07367-222240",
+    "address": "एसडीएम न्यायालय परिसर, कोर्ट रोड, बड़नगर",
+    "isAvailable24x7": false,
+    "lastVerifiedAt": "2026-10-10"
+  },
+  {
+    "id": "cnt-7",
+    "organizationName": "तहसीलदार कार्यालय बड़नगर",
+    "department": "राजस्व विभाग",
+    "category": "ADMINISTRATION",
+    "phoneNumber": "07367-222241",
+    "address": "तहसील कार्यालय परिसर, कोर्ट रोड, बड़नगर",
+    "isAvailable24x7": false,
+    "lastVerifiedAt": "2026-10-10"
+  },
+  {
+    "id": "cnt-8",
+    "organizationName": "विद्युत वितरण कंपनी (MPPKVVCL) विद्युत शिकायत केंद्र",
+    "department": "मध्य प्रदेश पश्चिम क्षेत्र विद्युत वितरण कंपनी",
+    "category": "UTILITY",
+    "phoneNumber": "1912",
+    "alternatePhone": "07367-222125 (बड़नगर सबस्टेशन)",
+    "address": "33/11 KV सबस्टेशन, उज्जैन रोड, बड़नगर",
+    "isAvailable24x7": true,
+    "lastVerifiedAt": "2026-10-24"
+  }
+]

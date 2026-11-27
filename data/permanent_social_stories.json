@@ -1,0 +1,17 @@
+[
+  {
+    "id": "story-init-1",
+    "authorName": "हम बड़नगर वाले",
+    "authorUsername": "humbarnagarwale",
+    "authorMobile": "9999900001",
+    "wardLocality": "प्रशासनिक कार्यालय (बड़नगर)",
+    "imageUrl": "https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=800&q=80",
+    "caption": "हम बड़नगर वाले — अपना बड़नगर, अपना परिवार! 24 घंटे की फोटो स्टोरी सेवा प्रारंभ।",
+    "isSuperAdmin": true,
+    "viewsCount": 42,
+    "likes": 18,
+    "likedBy": [],
+    "createdAt": "2026-11-18T02:48:34.531Z",
+    "expiresAt": "2026-11-19T02:48:34.531Z"
+  }
+]

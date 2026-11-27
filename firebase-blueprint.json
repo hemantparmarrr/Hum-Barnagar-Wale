@@ -1,0 +1,97 @@
+{
+  "entities": {
+    "CitizenProfile": {
+      "title": "CitizenProfile",
+      "description": "Public citizen profile after mobile OTP verification.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "Firebase Auth UID of the citizen",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "username": {
+          "type": "string",
+          "description": "Unique handle of the citizen",
+          "minLength": 3,
+          "maxLength": 25,
+          "pattern": "^[a-zA-Z0-9_]+$"
+        },
+        "fullName": {
+          "type": "string",
+          "description": "Full name of the citizen",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "wardLocality": {
+          "type": "string",
+          "description": "Ward or locality in Barnagar",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "isMobileVerified": {
+          "type": "boolean",
+          "description": "Whether the citizen mobile number was verified via OTP"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of registration"
+        }
+      },
+      "required": ["uid", "username", "fullName", "wardLocality", "isMobileVerified", "createdAt"]
+    },
+    "AdminAppSetting": {
+      "title": "AdminAppSetting",
+      "description": "Permanent cloud-backed admin portal configuration, layout order, section architecture, rules, categories, and tombstones (no PII).",
+      "type": "object",
+      "properties": {
+        "settingKey": {
+          "type": "string",
+          "description": "Setting identifier key",
+          "minLength": 1,
+          "maxLength": 64,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "payloadJson": {
+          "type": "string",
+          "description": "Serialized JSON payload of the permanent admin setting",
+          "minLength": 2,
+          "maxLength": 900000
+        },
+        "isCustomized": {
+          "type": "boolean",
+          "description": "Whether this setting was explicitly customized by an admin"
+        },
+        "updatedAtMs": {
+          "type": "integer",
+          "description": "Unix epoch milliseconds when this setting was updated"
+        },
+        "updatedBy": {
+          "type": "string",
+          "description": "Display name of the admin who updated the setting",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of the last update"
+        }
+      },
+      "required": ["settingKey", "payloadJson", "isCustomized", "updatedAtMs", "updatedBy", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/CitizenProfile" },
+      "description": "Verified citizen profiles keyed by Firebase Auth UID"
+    },
+    "/app_settings/{settingKey}": {
+      "schema": { "$ref": "#/entities/AdminAppSetting" },
+      "description": "Permanent cloud backup of Super Admin settings and configurations"
+    }
+  }
+}

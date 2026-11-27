@@ -1,0 +1,69 @@
+{
+  "categories": [
+    {
+      "id": "rent-house-room",
+      "title": "🏠 मकान / फ्लैट / कमरा / पीजी किराए पर (Residential Property)",
+      "subtitle": "मकान, स्वतंत्र घर, 1BHK/2BHK फ्लैट, सिंगल कमरा, दुकान के ऊपर रूम व हॉस्टल",
+      "iconKey": "home",
+      "order": 0,
+      "isHidden": false,
+      "createdAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "rent-shop-office",
+      "title": "🏪 दुकान / ऑफिस / गोदाम / शोरूम किराए पर (Commercial Property)",
+      "subtitle": "मुख्य बाजार की दुकान, ऑफिस स्पेस, गोदाम (Godown), खाली प्लॉट व शोरूम",
+      "iconKey": "store",
+      "order": 1,
+      "isHidden": false,
+      "createdAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "rent-event-tent",
+      "title": "⛺ शादी-ब्याह / मैरिज गार्डन / टेंट, बर्तन व कैटरिंग सामान",
+      "subtitle": "मैरिज गार्डन, धर्मशाला, टेंट हाउस सामान, कुर्सियाँ, दरी, बड़े बर्तन, स्टेज व डेकोरेशन",
+      "iconKey": "tent",
+      "order": 2,
+      "isHidden": false,
+      "createdAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "rent-tractor-agri",
+      "title": "🚜 ट्रैक्टर / ट्रॉली / हार्वेस्टर एवं कृषि यंत्र किराए पर",
+      "subtitle": "ट्रैक्टर, रोटावेटर, थ्रेशर, सीड ड्रिल, कल्टीवेटर, स्प्रे पंप एवं खेती के सभी उपकरण",
+      "iconKey": "truck",
+      "order": 3,
+      "isHidden": false,
+      "createdAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "rent-vehicles",
+      "title": "🚗 कार / पिकअप / लोडिंग वाहन / बारात वाहन किराए पर",
+      "subtitle": "कार, बोलेरो, तूफान, छोटा हाथी, पिकअप, आयशर व माल वाहक गाड़ियाँ",
+      "iconKey": "truck",
+      "order": 4,
+      "isHidden": false,
+      "createdAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "rent-electronics-dj",
+      "title": "🔊 जनरेटर / कूलर / एसी / साउंड-डीजे / लाइट व कैमरा किराए पर",
+      "subtitle": "जनरेटर सेट, बड़े कूलर, एसी, पंखे, साउंड सिस्टम, डीजे, रोड लाइट, कैमरा व ड्रोन",
+      "iconKey": "speaker",
+      "order": 5,
+      "isHidden": false,
+      "createdAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "rent-tools-furniture",
+      "title": "🛠️ मशीनरी / कंस्ट्रक्शन टूल्स / फर्नीचर एवं अन्य सभी किराए का सामान",
+      "subtitle": "सेंटरिंग सामान, मिक्सर मशीन, ड्रिल/कटर मशीन, सीढ़ी, फर्नीचर, मेडिकल बेड/ऑक्सीजन व अन्य सामान",
+      "iconKey": "wrench",
+      "order": 6,
+      "isHidden": false,
+      "createdAt": "2026-01-01T00:00:00.000Z"
+    }
+  ],
+  "items": [],
+  "updatedAt": "2026-11-27T09:25:06.938Z"
+}

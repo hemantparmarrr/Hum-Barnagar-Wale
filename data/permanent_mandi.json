@@ -1,0 +1,558 @@
+{
+  "mandiBhavList": [
+    {
+      "commodity": "सोयाबीन",
+      "variety": "JS-9560 / 2034",
+      "minPrice": 4200,
+      "maxPrice": 4850,
+      "modalPrice": 4620,
+      "unit": "प्रति क्विंटल (₹/Qtl)",
+      "id": "crop-soyabean"
+    },
+    {
+      "commodity": "गेहूं",
+      "variety": "लोकवन (Lokwan)",
+      "minPrice": 2650,
+      "maxPrice": 3180,
+      "modalPrice": 2950,
+      "unit": "प्रति क्विंटल (₹/Qtl)",
+      "id": "crop-gehun"
+    },
+    {
+      "commodity": "चना",
+      "variety": "देसी / विशाल",
+      "minPrice": 5800,
+      "maxPrice": 7100,
+      "modalPrice": 6450,
+      "unit": "प्रति क्विंटल (₹/Qtl)",
+      "id": "crop-chana"
+    },
+    {
+      "id": "crop-dollar-chana",
+      "commodity": "डॉलर चना",
+      "variety": "काबुली बोल्ड",
+      "minPrice": 9800,
+      "maxPrice": 12650,
+      "modalPrice": 11400,
+      "unit": "प्रति क्विंटल (₹/Qtl)",
+      "arrivals": "मध्यम आवक",
+      "trend": "UP"
+    },
+    {
+      "commodity": "लहसुन",
+      "variety": "रियावन / देसी बोल्ड",
+      "minPrice": 8500,
+      "maxPrice": 19500,
+      "modalPrice": 14200,
+      "unit": "प्रति क्विंटल (₹/Qtl)",
+      "id": "crop-lahsun"
+    },
+    {
+      "commodity": "प्याज",
+      "variety": "लाल नासिक",
+      "minPrice": 1600,
+      "maxPrice": 2800,
+      "modalPrice": 2300,
+      "unit": "प्रति क्विंटल (₹/Qtl)",
+      "id": "crop-pyaj"
+    },
+    {
+      "commodity": "मेथी एवं धनिया",
+      "variety": "मालवी बोल्ड",
+      "minPrice": 5200,
+      "maxPrice": 6800,
+      "modalPrice": 6100,
+      "unit": "प्रति क्विंटल (₹/Qtl)"
+    }
+  ],
+  "mandiNotice": "कृषि उपज मंडी बड़नगर में जिंसों की आवक एवं नीलामी प्रातः 10:30 बजे से प्रारंभ होती है। किसान बंधु अपनी उपज सूखी व साफ लाएं।",
+  "mandiLastSync": "2026-11-25T11:55:24.181Z",
+  "mandiHistoryByDate": {
+    "2026-11-25": {
+      "date": "2026-11-25",
+      "rates": [
+        {
+          "commodity": "सोयाबीन",
+          "variety": "JS-9560 / 2034",
+          "minPrice": 4200,
+          "maxPrice": 4850,
+          "modalPrice": 4620,
+          "unit": "प्रति क्विंटल (₹/Qtl)",
+          "id": "crop-soyabean"
+        },
+        {
+          "commodity": "गेहूं",
+          "variety": "लोकवन (Lokwan)",
+          "minPrice": 2650,
+          "maxPrice": 3180,
+          "modalPrice": 2950,
+          "unit": "प्रति क्विंटल (₹/Qtl)",
+          "id": "crop-gehun"
+        },
+        {
+          "commodity": "चना",
+          "variety": "देसी / विशाल",
+          "minPrice": 5800,
+          "maxPrice": 7100,
+          "modalPrice": 6450,
+          "unit": "प्रति क्विंटल (₹/Qtl)",
+          "id": "crop-chana"
+        },
+        {
+          "id": "crop-dollar-chana",
+          "commodity": "डॉलर चना",
+          "variety": "काबुली बोल्ड",
+          "minPrice": 9800,
+          "maxPrice": 12650,
+          "modalPrice": 11400,
+          "unit": "प्रति क्विंटल (₹/Qtl)",
+          "arrivals": "मध्यम आवक",
+          "trend": "UP"
+        },
+        {
+          "commodity": "लहसुन",
+          "variety": "रियावन / देसी बोल्ड",
+          "minPrice": 8500,
+          "maxPrice": 19500,
+          "modalPrice": 14200,
+          "unit": "प्रति क्विंटल (₹/Qtl)",
+          "id": "crop-lahsun"
+        },
+        {
+          "commodity": "प्याज",
+          "variety": "लाल नासिक",
+          "minPrice": 1600,
+          "maxPrice": 2800,
+          "modalPrice": 2300,
+          "unit": "प्रति क्विंटल (₹/Qtl)",
+          "id": "crop-pyaj"
+        },
+        {
+          "commodity": "मेथी एवं धनिया",
+          "variety": "मालवी बोल्ड",
+          "minPrice": 5200,
+          "maxPrice": 6800,
+          "modalPrice": 6100,
+          "unit": "प्रति क्विंटल (₹/Qtl)"
+        }
+      ],
+      "notice": "कृषि उपज मंडी बड़नगर में जिंसों की आवक एवं नीलामी प्रातः 10:30 बजे से प्रारंभ होती है। किसान बंधु अपनी उपज सूखी व साफ लाएं।",
+      "lastUpdatedIso": "2026-11-25T11:55:24.181Z",
+      "updatedBy": "एडमिन"
+    },
+    "2026-11-24": {
+      "date": "2026-11-24",
+      "rates": [
+        {
+          "commodity": "सोयाबीन",
+          "variety": "JS-9560 / 2034",
+          "minPrice": 4170,
+          "maxPrice": 4820,
+          "modalPrice": 4590,
+          "unit": "प्रति क्विंटल (₹/Qtl)",
+          "id": "crop-soyabean",
+          "trend": "DOWN"
+        },
+        {
+          "commodity": "गेहूं",
+          "variety": "लोकवन (Lokwan)",
+          "minPrice": 2665,
+          "maxPrice": 3195,
+          "modalPrice": 2965,
+          "unit": "प्रति क्विंटल (₹/Qtl)",
+          "id": "crop-gehun",
+          "trend": "UP"
+        },
+        {
+          "commodity": "चना",
+          "variety": "देसी / विशाल",
+          "minPrice": 5755,
+          "maxPrice": 7055,
+          "modalPrice": 6405,
+          "unit": "प्रति क्विंटल (₹/Qtl)",
+          "id": "crop-chana",
+          "trend": "DOWN"
+        },
+        {
+          "id": "crop-dollar-chana",
+          "commodity": "डॉलर चना",
+          "variety": "काबुली बोल्ड",
+          "minPrice": 9680,
+          "maxPrice": 12530,
+          "modalPrice": 11280,
+          "unit": "प्रति क्विंटल (₹/Qtl)",
+          "arrivals": "मध्यम आवक",
+          "trend": "DOWN"
+        },
+        {
+          "commodity": "लहसुन",
+          "variety": "रियावन / देसी बोल्ड",
+          "minPrice": 8720,
+          "maxPrice": 19720,
+          "modalPrice": 14420,
+          "unit": "प्रति क्विंटल (₹/Qtl)",
+          "id": "crop-lahsun",
+          "trend": "UP"
+        },
+        {
+          "commodity": "प्याज",
+          "variety": "लाल नासिक",
+          "minPrice": 1560,
+          "maxPrice": 2760,
+          "modalPrice": 2260,
+          "unit": "प्रति क्विंटल (₹/Qtl)",
+          "id": "crop-pyaj",
+          "trend": "DOWN"
+        }
+      ],
+      "notice": "कृषि उपज मंडी बड़नगर में जिंसों की आवक एवं नीलामी प्रातः 10:30 बजे से प्रारंभ होती है। किसान बंधु अपनी उपज सूखी व साफ लाएं।",
+      "lastUpdatedIso": "2026-11-24T11:15:00.000Z",
+      "updatedBy": "बड़नगर मंडी अभिलेख"
+    },
+    "2026-11-23": {
+      "date": "2026-11-23",
+      "rates": [
+        {
+          "commodity": "सोयाबीन",
+          "variety": "JS-9560 / 2034",
+          "minPrice": 4145,
+          "maxPrice": 4795,
+          "modalPrice": 4565,
+          "unit": "प्रति क्विंटल (₹/Qtl)",
+          "id": "crop-soyabean",
+          "trend": "DOWN"
+        },
+        {
+          "commodity": "गेहूं",
+          "variety": "लोकवन (Lokwan)",
+          "minPrice": 2630,
+          "maxPrice": 3160,
+          "modalPrice": 2930,
+          "unit": "प्रति क्विंटल (₹/Qtl)",
+          "id": "crop-gehun",
+          "trend": "DOWN"
+        },
+        {
+          "commodity": "चना",
+          "variety": "देसी / विशाल",
+          "minPrice": 5720,
+          "maxPrice": 7020,
+          "modalPrice": 6370,
+          "unit": "प्रति क्विंटल (₹/Qtl)",
+          "id": "crop-chana",
+          "trend": "DOWN"
+        },
+        {
+          "id": "crop-dollar-chana",
+          "commodity": "डॉलर चना",
+          "variety": "काबुली बोल्ड",
+          "minPrice": 9590,
+          "maxPrice": 12440,
+          "modalPrice": 11190,
+          "unit": "प्रति क्विंटल (₹/Qtl)",
+          "arrivals": "मध्यम आवक",
+          "trend": "DOWN"
+        },
+        {
+          "commodity": "लहसुन",
+          "variety": "रियावन / देसी बोल्ड",
+          "minPrice": 8910,
+          "maxPrice": 19910,
+          "modalPrice": 14610,
+          "unit": "प्रति क्विंटल (₹/Qtl)",
+          "id": "crop-lahsun",
+          "trend": "UP"
+        },
+        {
+          "commodity": "प्याज",
+          "variety": "लाल नासिक",
+          "minPrice": 1635,
+          "maxPrice": 2835,
+          "modalPrice": 2335,
+          "unit": "प्रति क्विंटल (₹/Qtl)",
+          "id": "crop-pyaj",
+          "trend": "UP"
+        }
+      ],
+      "notice": "कृषि उपज मंडी बड़नगर में जिंसों की आवक एवं नीलामी प्रातः 10:30 बजे से प्रारंभ होती है। किसान बंधु अपनी उपज सूखी व साफ लाएं।",
+      "lastUpdatedIso": "2026-11-23T11:15:00.000Z",
+      "updatedBy": "बड़नगर मंडी अभिलेख"
+    },
+    "2026-11-22": {
+      "date": "2026-11-22",
+      "rates": [
+        {
+          "commodity": "सोयाबीन",
+          "variety": "JS-9560 / 2034",
+          "minPrice": 4185,
+          "maxPrice": 4835,
+          "modalPrice": 4605,
+          "unit": "प्रति क्विंटल (₹/Qtl)",
+          "id": "crop-soyabean",
+          "trend": "DOWN"
+        },
+        {
+          "commodity": "गेहूं",
+          "variety": "लोकवन (Lokwan)",
+          "minPrice": 2675,
+          "maxPrice": 3205,
+          "modalPrice": 2975,
+          "unit": "प्रति क्विंटल (₹/Qtl)",
+          "id": "crop-gehun",
+          "trend": "UP"
+        },
+        {
+          "commodity": "चना",
+          "variety": "देसी / विशाल",
+          "minPrice": 5765,
+          "maxPrice": 7065,
+          "modalPrice": 6415,
+          "unit": "प्रति क्विंटल (₹/Qtl)",
+          "id": "crop-chana",
+          "trend": "DOWN"
+        },
+        {
+          "id": "crop-dollar-chana",
+          "commodity": "डॉलर चना",
+          "variety": "काबुली बोल्ड",
+          "minPrice": 9710,
+          "maxPrice": 12560,
+          "modalPrice": 11310,
+          "unit": "प्रति क्विंटल (₹/Qtl)",
+          "arrivals": "मध्यम आवक",
+          "trend": "DOWN"
+        },
+        {
+          "commodity": "लहसुन",
+          "variety": "रियावन / देसी बोल्ड",
+          "minPrice": 8320,
+          "maxPrice": 19320,
+          "modalPrice": 14020,
+          "unit": "प्रति क्विंटल (₹/Qtl)",
+          "id": "crop-lahsun",
+          "trend": "DOWN"
+        },
+        {
+          "commodity": "प्याज",
+          "variety": "लाल नासिक",
+          "minPrice": 1540,
+          "maxPrice": 2740,
+          "modalPrice": 2240,
+          "unit": "प्रति क्विंटल (₹/Qtl)",
+          "id": "crop-pyaj",
+          "trend": "DOWN"
+        }
+      ],
+      "notice": "कृषि उपज मंडी बड़नगर में जिंसों की आवक एवं नीलामी प्रातः 10:30 बजे से प्रारंभ होती है। किसान बंधु अपनी उपज सूखी व साफ लाएं।",
+      "lastUpdatedIso": "2026-11-22T11:15:00.000Z",
+      "updatedBy": "बड़नगर मंडी अभिलेख"
+    },
+    "2026-11-21": {
+      "date": "2026-11-21",
+      "rates": [
+        {
+          "commodity": "सोयाबीन",
+          "variety": "JS-9560 / 2034",
+          "minPrice": 4130,
+          "maxPrice": 4780,
+          "modalPrice": 4550,
+          "unit": "प्रति क्विंटल (₹/Qtl)",
+          "id": "crop-soyabean",
+          "trend": "DOWN"
+        },
+        {
+          "commodity": "गेहूं",
+          "variety": "लोकवन (Lokwan)",
+          "minPrice": 2620,
+          "maxPrice": 3150,
+          "modalPrice": 2920,
+          "unit": "प्रति क्विंटल (₹/Qtl)",
+          "id": "crop-gehun",
+          "trend": "DOWN"
+        },
+        {
+          "commodity": "चना",
+          "variety": "देसी / विशाल",
+          "minPrice": 5690,
+          "maxPrice": 6990,
+          "modalPrice": 6340,
+          "unit": "प्रति क्विंटल (₹/Qtl)",
+          "id": "crop-chana",
+          "trend": "DOWN"
+        },
+        {
+          "id": "crop-dollar-chana",
+          "commodity": "डॉलर चना",
+          "variety": "काबुली बोल्ड",
+          "minPrice": 9520,
+          "maxPrice": 12370,
+          "modalPrice": 11120,
+          "unit": "प्रति क्विंटल (₹/Qtl)",
+          "arrivals": "मध्यम आवक",
+          "trend": "DOWN"
+        },
+        {
+          "commodity": "लहसुन",
+          "variety": "रियावन / देसी बोल्ड",
+          "minPrice": 8160,
+          "maxPrice": 19160,
+          "modalPrice": 13860,
+          "unit": "प्रति क्विंटल (₹/Qtl)",
+          "id": "crop-lahsun",
+          "trend": "DOWN"
+        },
+        {
+          "commodity": "प्याज",
+          "variety": "लाल नासिक",
+          "minPrice": 1620,
+          "maxPrice": 2820,
+          "modalPrice": 2320,
+          "unit": "प्रति क्विंटल (₹/Qtl)",
+          "id": "crop-pyaj",
+          "trend": "UP"
+        }
+      ],
+      "notice": "कृषि उपज मंडी बड़नगर में जिंसों की आवक एवं नीलामी प्रातः 10:30 बजे से प्रारंभ होती है। किसान बंधु अपनी उपज सूखी व साफ लाएं।",
+      "lastUpdatedIso": "2026-11-21T11:15:00.000Z",
+      "updatedBy": "बड़नगर मंडी अभिलेख"
+    },
+    "2026-11-20": {
+      "date": "2026-11-20",
+      "rates": [
+        {
+          "commodity": "सोयाबीन",
+          "variety": "JS-9560 / 2034",
+          "minPrice": 4160,
+          "maxPrice": 4810,
+          "modalPrice": 4580,
+          "unit": "प्रति क्विंटल (₹/Qtl)",
+          "id": "crop-soyabean",
+          "trend": "DOWN"
+        },
+        {
+          "commodity": "गेहूं",
+          "variety": "लोकवन (Lokwan)",
+          "minPrice": 2660,
+          "maxPrice": 3190,
+          "modalPrice": 2960,
+          "unit": "प्रति क्विंटल (₹/Qtl)",
+          "id": "crop-gehun",
+          "trend": "UP"
+        },
+        {
+          "commodity": "चना",
+          "variety": "देसी / विशाल",
+          "minPrice": 5740,
+          "maxPrice": 7040,
+          "modalPrice": 6390,
+          "unit": "प्रति क्विंटल (₹/Qtl)",
+          "id": "crop-chana",
+          "trend": "DOWN"
+        },
+        {
+          "id": "crop-dollar-chana",
+          "commodity": "डॉलर चना",
+          "variety": "काबुली बोल्ड",
+          "minPrice": 9640,
+          "maxPrice": 12490,
+          "modalPrice": 11240,
+          "unit": "प्रति क्विंटल (₹/Qtl)",
+          "arrivals": "मध्यम आवक",
+          "trend": "DOWN"
+        },
+        {
+          "commodity": "लहसुन",
+          "variety": "रियावन / देसी बोल्ड",
+          "minPrice": 8640,
+          "maxPrice": 19640,
+          "modalPrice": 14340,
+          "unit": "प्रति क्विंटल (₹/Qtl)",
+          "id": "crop-lahsun",
+          "trend": "UP"
+        },
+        {
+          "commodity": "प्याज",
+          "variety": "लाल नासिक",
+          "minPrice": 1525,
+          "maxPrice": 2725,
+          "modalPrice": 2225,
+          "unit": "प्रति क्विंटल (₹/Qtl)",
+          "id": "crop-pyaj",
+          "trend": "DOWN"
+        }
+      ],
+      "notice": "कृषि उपज मंडी बड़नगर में जिंसों की आवक एवं नीलामी प्रातः 10:30 बजे से प्रारंभ होती है। किसान बंधु अपनी उपज सूखी व साफ लाएं।",
+      "lastUpdatedIso": "2026-11-20T11:15:00.000Z",
+      "updatedBy": "बड़नगर मंडी अभिलेख"
+    },
+    "2026-11-19": {
+      "date": "2026-11-19",
+      "rates": [
+        {
+          "commodity": "सोयाबीन",
+          "variety": "JS-9560 / 2034",
+          "minPrice": 4110,
+          "maxPrice": 4760,
+          "modalPrice": 4530,
+          "unit": "प्रति क्विंटल (₹/Qtl)",
+          "id": "crop-soyabean",
+          "trend": "DOWN"
+        },
+        {
+          "commodity": "गेहूं",
+          "variety": "लोकवन (Lokwan)",
+          "minPrice": 2605,
+          "maxPrice": 3135,
+          "modalPrice": 2905,
+          "unit": "प्रति क्विंटल (₹/Qtl)",
+          "id": "crop-gehun",
+          "trend": "DOWN"
+        },
+        {
+          "commodity": "चना",
+          "variety": "देसी / विशाल",
+          "minPrice": 5675,
+          "maxPrice": 6975,
+          "modalPrice": 6325,
+          "unit": "प्रति क्विंटल (₹/Qtl)",
+          "id": "crop-chana",
+          "trend": "DOWN"
+        },
+        {
+          "id": "crop-dollar-chana",
+          "commodity": "डॉलर चना",
+          "variety": "काबुली बोल्ड",
+          "minPrice": 9480,
+          "maxPrice": 12330,
+          "modalPrice": 11080,
+          "unit": "प्रति क्विंटल (₹/Qtl)",
+          "arrivals": "मध्यम आवक",
+          "trend": "DOWN"
+        },
+        {
+          "commodity": "लहसुन",
+          "variety": "रियावन / देसी बोल्ड",
+          "minPrice": 8240,
+          "maxPrice": 19240,
+          "modalPrice": 13940,
+          "unit": "प्रति क्विंटल (₹/Qtl)",
+          "id": "crop-lahsun",
+          "trend": "DOWN"
+        },
+        {
+          "commodity": "प्याज",
+          "variety": "लाल नासिक",
+          "minPrice": 1490,
+          "maxPrice": 2690,
+          "modalPrice": 2190,
+          "unit": "प्रति क्विंटल (₹/Qtl)",
+          "id": "crop-pyaj",
+          "trend": "DOWN"
+        }
+      ],
+      "notice": "कृषि उपज मंडी बड़नगर में जिंसों की आवक एवं नीलामी प्रातः 10:30 बजे से प्रारंभ होती है। किसान बंधु अपनी उपज सूखी व साफ लाएं।",
+      "lastUpdatedIso": "2026-11-19T11:15:00.000Z",
+      "updatedBy": "बड़नगर मंडी अभिलेख"
+    }
+  }
+}

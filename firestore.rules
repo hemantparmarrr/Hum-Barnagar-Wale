@@ -1,0 +1,91 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global default-deny safety net (Zero-Trust Architecture)
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isAdmin() {
+      return isSignedIn() &&
+        request.auth.token.email == 'hemantparmarrr@gmail.com' &&
+        request.auth.token.email_verified == true;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    // Rejects common XSS / script injection patterns at the database layer
+    function isSafeText(val) {
+      return val is string &&
+        !val.matches('(?i).*<\\s*script.*') &&
+        !val.matches('(?i).*javascript\\s*:.*') &&
+        !val.matches('(?i).*on(error|load|click|mouseover)\\s*=.*') &&
+        !val.matches('(?i).*<\\s*iframe.*');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isValidCitizenProfile(data) {
+      return data.keys().hasAll(['uid', 'username', 'fullName', 'wardLocality', 'isMobileVerified', 'createdAt']) &&
+        data.keys().hasOnly(['uid', 'username', 'fullName', 'wardLocality', 'isMobileVerified', 'createdAt']) &&
+        data.uid is string && data.uid.size() >= 1 && data.uid.size() <= 128 &&
+        data.uid == request.auth.uid &&
+        data.username is string && data.username.size() >= 3 && data.username.size() <= 25 &&
+        data.username.matches('^[a-zA-Z0-9_]+$') &&
+        data.fullName is string && data.fullName.size() >= 1 && data.fullName.size() <= 100 &&
+        isSafeText(data.fullName) &&
+        data.wardLocality is string && data.wardLocality.size() >= 1 && data.wardLocality.size() <= 120 &&
+        isSafeText(data.wardLocality) &&
+        data.isMobileVerified is bool &&
+        data.createdAt is timestamp;
+    }
+
+    match /users/{userId} {
+      allow get: if isSignedIn() && isValidId(userId) && (request.auth.uid == userId || isAdmin());
+      allow list: if isAdmin();
+      allow create: if isSignedIn() && isValidId(userId) && request.auth.uid == userId &&
+        isValidCitizenProfile(incoming()) &&
+        incoming().createdAt == request.time;
+      allow update: if isSignedIn() && isValidCitizenProfile(incoming()) &&
+        isValidId(userId) && (request.auth.uid == userId || isAdmin()) &&
+        incoming().uid == existing().uid &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().diff(existing()).affectedKeys().hasOnly(['fullName', 'wardLocality', 'username']);
+      allow delete: if isAdmin();
+    }
+
+    function isValidAdminSetting(data, settingKey) {
+      return data.keys().hasAll(['settingKey', 'payloadJson', 'isCustomized', 'updatedAtMs', 'updatedBy', 'updatedAt']) &&
+        data.keys().hasOnly(['settingKey', 'payloadJson', 'isCustomized', 'updatedAtMs', 'updatedBy', 'updatedAt']) &&
+        data.settingKey is string && data.settingKey == settingKey &&
+        data.payloadJson is string && data.payloadJson.size() >= 2 && data.payloadJson.size() <= 900000 &&
+        isSafeText(data.payloadJson) &&
+        data.isCustomized is bool &&
+        data.updatedAtMs is int && data.updatedAtMs > 0 &&
+        data.updatedBy is string && data.updatedBy.size() >= 1 && data.updatedBy.size() <= 120 &&
+        isSafeText(data.updatedBy) &&
+        data.updatedAt is timestamp;
+    }
+
+    match /app_settings/{settingKey} {
+      allow get: if isValidId(settingKey);
+      allow list: if true;
+      allow create, update: if isAdmin() && isValidId(settingKey) &&
+        isValidAdminSetting(incoming(), settingKey) &&
+        incoming().updatedAt == request.time;
+      allow delete: if isAdmin() && isValidId(settingKey);
+    }
+  }
+}

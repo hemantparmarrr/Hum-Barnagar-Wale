@@ -1,0 +1,11 @@
+{
+  "name": "Hum Barnagar Wale",
+  "description": "Hum Barnagar Wale - Civic Welfare, Emergency Services & Community Support Platform for Barnagar, Ujjain (MP) | अपना बड़नगर, अपना परिवार — सेवा, सहयोग और समाधान",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

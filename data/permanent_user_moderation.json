@@ -1,0 +1,14 @@
+{
+  "bannedUsers": [],
+  "deletedUsers": [
+    {
+      "mobile": "8770533925",
+      "fullName": "हटाया गया यूजर",
+      "deletedAt": "2026-11-18T11:38:00.000Z",
+      "deletedBy": "सुपर एडमिन"
+    }
+  ],
+  "isCustomized": true,
+  "updatedAt": "2026-11-18T11:38:00.000Z",
+  "updatedBy": "सुपर एडमिन"
+}

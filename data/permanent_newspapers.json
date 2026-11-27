@@ -1,0 +1,71 @@
+[
+  {
+    "id": "np-dainik-bhaskar-bng",
+    "name": "दैनिक भास्कर — बड़नगर संस्करण",
+    "journalistName": "बड़नगर ब्यूरो प्रमुख / संवाददाता",
+    "tagline": "बड़नगर नगर व ग्रामीण क्षेत्र की प्रमुख दैनिक खबरें एवं कटिंग",
+    "bureauContact": "बड़नगर ब्यूरो कार्यालय",
+    "epaperUrl": "https://www.bhaskar.com/local/mp/ujjain/badnagar/",
+    "accentColor": "blue",
+    "order": 0,
+    "editions": [
+      {
+        "id": "ed-db-1",
+        "title": "बड़नगर कृषि उपज मंडी में नई आवक व नगर विकास समाचार",
+        "date": "2026-11-13",
+        "description": "बड़नगर तहसील एवं आसपास के ग्रामीण अंचल की प्रमुख खबरें।",
+        "externalUrl": "https://www.bhaskar.com/local/mp/ujjain/badnagar/",
+        "createdAt": "2026-11-13T16:09:54.251Z"
+      }
+    ],
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "np-patrika-bng",
+    "name": "पत्रिका — बड़नगर सिटी",
+    "journalistName": "पत्रिका बड़नगर प्रतिनिधि",
+    "tagline": "बड़नगर शहर की जनसमस्याएं, सामाजिक आयोजन एवं विशेष कवरेज",
+    "bureauContact": "पत्रिका बड़नगर संवाददाता",
+    "epaperUrl": "https://www.patrika.com/ujjain-news",
+    "accentColor": "crimson",
+    "order": 1,
+    "editions": [],
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "np-naidunia-bng",
+    "name": "नईदुनिया — बड़नगर जागरण",
+    "journalistName": "नईदुनिया बड़नगर संवाददाता",
+    "tagline": "बड़नगर-उज्जैन संभाग समाचार, शिक्षा, संस्कृति एवं व्यापार बुलेटिन",
+    "bureauContact": "नईदुनिया बड़नगर डेस्क",
+    "epaperUrl": "https://www.naidunia.com/madhya-pradesh/ujjain",
+    "accentColor": "emerald",
+    "order": 2,
+    "editions": [],
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "np-agniban-bng",
+    "name": "अग्निबाण — बड़नगर विशेष",
+    "journalistName": "अग्निबाण बड़नगर संवाददाता",
+    "tagline": "मालवा अंचल एवं बड़नगर का लोकप्रिय सांध्यकालीन व दैनिक समाचार पत्र",
+    "bureauContact": "अग्निबाण बड़नगर प्रतिनिधि",
+    "epaperUrl": "",
+    "accentColor": "amber",
+    "order": 3,
+    "editions": [],
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "np-local-malwa-bng",
+    "name": "बड़नगर स्थानीय साप्ताहिक एवं मालवा दर्पण",
+    "journalistName": "स्थानीय पत्रकार मंडल बड़नगर",
+    "tagline": "बड़नगर के स्थानीय पत्रकारों, साप्ताहिक बुलेटिन एवं नगर की विशेष खबरों की लाइन",
+    "bureauContact": "स्थानीय प्रेस क्लब बड़नगर",
+    "epaperUrl": "",
+    "accentColor": "purple",
+    "order": 4,
+    "editions": [],
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  }
+]

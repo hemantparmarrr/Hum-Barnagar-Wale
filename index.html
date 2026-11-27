@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="hi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <script>
+      (function () {
+        window.addEventListener('unhandledrejection', function (e) {
+          if (e && e.reason && String(e.reason.message || e.reason).indexOf('WebSocket closed without opened') !== -1) {
+            e.preventDefault();
+          }
+        });
+        var NativeWebSocket = window.WebSocket;
+        if (!NativeWebSocket) return;
+        function PatchedWebSocket(url, protocols) {
+          var protoStr = Array.isArray(protocols) ? protocols.join(',') : String(protocols || '');
+          if (protoStr.indexOf('vite-hmr') !== -1 || protoStr.indexOf('vite-ping') !== -1) {
+            var fakeWs = {
+              url: String(url || ''),
+              protocol: protoStr,
+              readyState: 1,
+               bufferedAmount: 0,
+              extensions: '',
+              binaryType: 'blob',
+              onopen: null,
+              onerror: null,
+              onclose: null,
+              onmessage: null,
+              send: function () {},
+              close: function () { this.readyState = 3; },
+              addEventListener: function (type, fn) {
+                if (type === 'open' && typeof fn === 'function') {
+                  setTimeout(function () { try { fn({ type: 'open' }); } catch (_) {} }, 10);
+                }
+              },
+              removeEventListener: function () {},
+              dispatchEvent: function () { return true; }
+            };
+            setTimeout(function () {
+              if (typeof fakeWs.onopen === 'function') {
+                try { fakeWs.onopen({ type: 'open' }); } catch (_) {}
+              }
+            }, 10);
+            return fakeWs;
+          }
+          return protocols !== undefined ? new NativeWebSocket(url, protocols) : new NativeWebSocket(url);
+        }
+        PatchedWebSocket.prototype = NativeWebSocket.prototype;
+        PatchedWebSocket.CONNECTING = 0;
+        PatchedWebSocket.OPEN = 1;
+        PatchedWebSocket.CLOSING = 2;
+        PatchedWebSocket.CLOSED = 3;
+        window.WebSocket = PatchedWebSocket;
+      })();
+    </script>
+    <title>हम बड़नगर वाले (Hum Barnagar Wale) — बड़नगर समाचार, अस्पताल, मंडी भाव व सेवाएं</title>
+    <meta name="description" content="बड़नगर (जिला उज्जैन, म.प्र.) का आधिकारिक नागरिक पोर्टल — बड़नगर अस्पताल और क्लिनिक, ताज़ा समाचार, मंडी भाव, बस-ट्रेन समय, रक्तदान, स्थानीय बाजार, मंदिर और जनसमस्या निवारण।" />
+    <meta name="keywords" content="बड़नगर, Barnagar, Badnagar, हम बड़नगर वाले, Hum Barnagar Wale, humbarnagarwale, बड़नगर उज्जैन, Barnagar Ujjain MP, बड़नगर अस्पताल और क्लिनिक, Barnagar Hospital Clinic, बड़नगर डॉक्टर, बड़नगर मंडी भाव आज, Barnagar Mandi Bhav Today, बड़नगर समाचार, Barnagar News Today, बड़नगर बस टाइम टेबल, बड़नगर ट्रेन समय, Barnagar Bus Train Timing, बड़नगर रक्तदान, Barnagar Blood Donor, बड़नगर जनसमस्या, बड़नगर प्रसिद्ध मंदिर, बड़नगर बाजार दुकानें, बड़नगर रोजगार, बड़नगर अखबार, Barnagar Local Directory, Barnagar Emergency Contacts" />
+    <meta name="author" content="हम बड़नगर वाले (Hum Barnagar Wale)" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="geo.region" content="IN-MP" />
+    <meta name="geo.placename" content="Barnagar, Ujjain, Madhya Pradesh" />
+    <meta name="geo.position" content="23.0644;75.3831" />
+    <meta name="ICBM" content="23.0644, 75.3831" />
+    <link rel="canonical" href="https://humbarnagarwale.ai.studio/" />
+
+    <!-- OpenGraph / WhatsApp / Facebook Social Cards -->
+    <meta property="og:title" content="हम बड़नगर वाले (Hum Barnagar Wale) — बड़नगर का संपूर्ण डिजिटल पोर्टल" />
+    <meta property="og:description" content="बड़नगर (उज्जैन, म.प्र.) की हर जरूरी जानकारी एक ही जगह: अस्पताल और क्लिनिक, ताज़ा समाचार, मंडी भाव, बस-ट्रेन समय, रक्तदान, बाजार, मंदिर, रोजगार और जनसमस्या।" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="हम बड़नगर वाले (Hum Barnagar Wale)" />
+    <meta property="og:url" content="https://humbarnagarwale.ai.studio/" />
+    <meta property="og:locale" content="hi_IN" />
+    <meta property="og:image" content="https://humbarnagarwale.ai.studio/og-share-banner.jpg" />
+    <meta property="og:image:secure_url" content="https://humbarnagarwale.ai.studio/og-share-banner.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="हम बड़नगर वाले — बड़नगर डिजिटल नागरिक पोर्टल" />
+    <meta itemprop="name" content="हम बड़नगर वाले (Hum Barnagar Wale) — बड़नगर का संपूर्ण डिजिटल पोर्टल" />
+    <meta itemprop="description" content="बड़नगर (उज्जैन, म.प्र.) की हर जरूरी जानकारी एक ही जगह: अस्पताल और क्लिनिक, ताज़ा समाचार, मंडी भाव, बस-ट्रेन समय, रक्तदान, बाजार, मंदिर, रोजगार और जनसमस्या।" />
+    <meta itemprop="image" content="https://humbarnagarwale.ai.studio/og-share-banner.jpg" />
+
+    <!-- Twitter / X Cards -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@humbarnagarwale" />
+    <meta name="twitter:title" content="हम बड़नगर वाले — बड़नगर अस्पताल, समाचार, मंडी भाव व नागरिक सेवाएं" />
+    <meta name="twitter:description" content="बड़नगर (जिला उज्जैन, म.प्र.) का संपूर्ण नागरिक पोर्टल: अस्पताल और क्लिनिक, रक्तदान, मंडी भाव, बस-ट्रेन समय, स्थानीय बाजार, समाचार और जनसमस्या।" />
+    <meta name="twitter:image" content="https://humbarnagarwale.ai.studio/og-share-banner.jpg" />
+    <meta name="twitter:image:alt" content="हम बड़नगर वाले — बड़नगर डिजिटल नागरिक पोर्टल" />
+
+    <!-- Schema.org Structured Data (JSON-LD) for Google Search Ranking, Rich Results & Sitelinks -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://humbarnagarwale.ai.studio/#organization",
+          "name": "हम बड़नगर वाले",
+          "alternateName": ["Hum Barnagar Wale", "Hum Badnagar Wale", "humbarnagarwale"],
+          "url": "https://humbarnagarwale.ai.studio/",
+          "logo": "https://humbarnagarwale.ai.studio/emblem-256.png",
+          "areaServed": {
+            "@type": "City",
+            "name": "Barnagar",
+            "alternateName": ["बड़नगर", "Badnagar"],
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Barnagar",
+              "addressRegion": "Madhya Pradesh",
+              "postalCode": "456771",
+              "addressCountry": "IN"
+            }
+          },
+          "sameAs": [
+            "https://www.facebook.com/humbarnagarwale",
+            "https://www.facebook.com/groups/humbarnagarwale",
+            "https://www.instagram.com/humbarnagarwale",
+            "https://x.com/humbarnagarwale",
+            "https://www.threads.net/@humbarnagarwale",
+            "https://youtube.com/@humbarnagarwale"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://humbarnagarwale.ai.studio/#website",
+          "url": "https://humbarnagarwale.ai.studio/",
+          "name": "हम बड़नगर वाले",
+          "alternateName": [
+            "Hum Barnagar Wale",
+            "Hum Badnagar Wale",
+            "humbarnagarwale",
+            "Barnagar Portal",
+            "बड़नगर पोर्टल",
+            "अपना बड़नगर अपना परिवार"
+          ],
+          "description": "बड़नगर, जिला उज्जैन (म.प्र.) का नागरिक जनसेवा, अस्पताल और क्लिनिक, रक्तदान, जनसमस्या निवारण, प्रसिद्ध मंदिर, मंडी भाव, बस-ट्रेन समय, स्थानीय बाजार व समाचार पोर्टल।",
+          "publisher": { "@id": "https://humbarnagarwale.ai.studio/#organization" },
+          "inLanguage": ["hi-IN", "en-IN"],
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://humbarnagarwale.ai.studio/?q={search_term_string}",
+            "query-input": "required name=search_term_string"
+          }
+        },
+        {
+          "@type": "WebApplication",
+          "@id": "https://humbarnagarwale.ai.studio/#webapp",
+          "name": "हम बड़नगर वाले (Hum Barnagar Wale)",
+          "url": "https://humbarnagarwale.ai.studio/",
+          "applicationCategory": "PublicServiceApplication",
+          "operatingSystem": "All",
+          "description": "Complete Civic Portal for Barnagar (Badnagar), Ujjain, MP — Hospitals & Clinics, Blood Donation, Mandi Bhav, Bus & Train Timings, Local Businesses, News, Temples & Grievances.",
+          "areaServed": {
+            "@type": "City",
+            "name": "Barnagar",
+            "alternateName": ["बड़नगर", "Badnagar"],
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Ujjain, Madhya Pradesh, India",
+              "postalCode": "456771"
+            }
+          },
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "INR"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://humbarnagarwale.ai.studio/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "बड़नगर में अस्पताल और क्लिनिक की जानकारी कहाँ मिलेगी?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "हम बड़नगर वाले पोर्टल के 'अस्पताल और क्लिनिक' सेक्शन में बड़नगर के अस्पतालों, क्लिनिकों, डॉक्टरों, 24x7 उपलब्धता, ICU, बेड, आयुष्मान सेवा और गूगल मैप लोकेशन की ताज़ा जानकारी उपलब्ध है।"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "बड़नगर मंडी भाव, बस-ट्रेन समय और ताज़ा समाचार कैसे देखें?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "हम बड़नगर वाले वेबसाइट पर बड़नगर कृषि उपज मंडी के दैनिक भाव, उज्जैन-इंदौर-रतलाम-बदनावर बस व ट्रेन समय सारणी, बड़नगर अखबार और ताज़ा स्थानीय समाचार प्रतिदिन अपडेट किए जाते हैं।"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "बड़नगर में रक्तदाता (Blood Donor), कारीगर या स्थानीय दुकान कैसे खोजें?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "हम बड़नगर वाले पर रक्तदान सेवा, स्थानीय बाजार निर्देशिका (Directory) और आवश्यकता सेक्शन के माध्यम से बड़नगर के रक्तदाताओं, दुकानों, पलम्बर, इलेक्ट्रिशियन, ड्राइवर व अन्य सेवाओं से सीधे संपर्क किया जा सकता है।"
+              }
+            }
+          ]
+        },
+        {
+          "@type": "ItemList",
+          "name": "हम बड़नगर वाले — प्रमुख सेवाएं (Site Navigation)",
+          "itemListElement": [
+            { "@type": "SiteNavigationElement", "position": 1, "name": "हम बड़नगर वाले — अस्पताल और क्लिनिक निर्देशिका", "url": "https://humbarnagarwale.ai.studio/hospitals" },
+            { "@type": "SiteNavigationElement", "position": 2, "name": "हम बड़नगर वाले — रक्तदान एवं आपातकालीन सेवा", "url": "https://humbarnagarwale.ai.studio/blood" },
+            { "@type": "SiteNavigationElement", "position": 3, "name": "हम बड़नगर वाले — समाचार व मंडी भाव", "url": "https://humbarnagarwale.ai.studio/news" },
+            { "@type": "SiteNavigationElement", "position": 4, "name": "हम बड़नगर वाले — वाहन समय सारणी (बस एवं ट्रेन)", "url": "https://humbarnagarwale.ai.studio/transport" },
+            { "@type": "SiteNavigationElement", "position": 5, "name": "हम बड़नगर वाले — स्थानीय बाजार व व्यापार निर्देशिका", "url": "https://humbarnagarwale.ai.studio/directory" },
+            { "@type": "SiteNavigationElement", "position": 6, "name": "हम बड़नगर वाले — अस्पताल व आपातकालीन संपर्क", "url": "https://humbarnagarwale.ai.studio/contacts" },
+            { "@type": "SiteNavigationElement", "position": 7, "name": "हम बड़नगर वाले — जनसमस्या निवारण पोर्टल", "url": "https://humbarnagarwale.ai.studio/complaints" },
+            { "@type": "SiteNavigationElement", "position": 8, "name": "हम बड़नगर वाले — बड़नगर प्रसिद्ध मंदिर व खान-पान", "url": "https://humbarnagarwale.ai.studio/famous" },
+            { "@type": "SiteNavigationElement", "position": 9, "name": "हम बड़नगर वाले — आवश्यकता (कारीगर व सेवाएं)", "url": "https://humbarnagarwale.ai.studio/avashyakta" },
+            { "@type": "SiteNavigationElement", "position": 10, "name": "हम बड़नगर वाले — बड़नगर अखबार (E-Paper)", "url": "https://humbarnagarwale.ai.studio/newspapers" },
+            { "@type": "SiteNavigationElement", "position": 11, "name": "हम बड़नगर वाले — रोजगार एवं खोया-पाया केंद्र", "url": "https://humbarnagarwale.ai.studio/jobs" },
+            { "@type": "SiteNavigationElement", "position": 12, "name": "हम बड़नगर वाले — जनसहयोग (Donation)", "url": "https://humbarnagarwale.ai.studio/sahyog" }
+          ]
+        }
+      ]
+    }
+    </script>
+
+    <!-- PWA meta tags -->
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="theme-color" content="#1e3a8a" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="बड़नगर वाले" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/pwa-192x192.png" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <script>
+      (function () {
+        try {
+          var isStandaloneApp =
+            (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) ||
+            window.navigator.standalone === true;
+          var urlParams = new URLSearchParams(window.location.search || '');
+          var queryView = urlParams.get('view');
+          var savedView = null;
+          try {
+            savedView = localStorage.getItem('bn_site_view_mode');
+          } catch (_) {}
+          var initialViewMode = 'mobile';
+          if (queryView === 'desktop' || queryView === 'mobile') {
+            initialViewMode = queryView;
+          } else if (!isStandaloneApp && (savedView === 'desktop' || savedView === 'mobile')) {
+            initialViewMode = savedView;
+          }
+          document.documentElement.setAttribute('data-view-mode', initialViewMode);
+        } catch (_) {
+          document.documentElement.setAttribute('data-view-mode', 'mobile');
+        }
+        try {
+          if ('scrollRestoration' in history) {
+            history.scrollRestoration = 'manual';
+          }
+          var resetToHeaderTop = function () {
+            try {
+              window.scrollTo(0, 0);
+              if (document.scrollingElement) document.scrollingElement.scrollTop = 0;
+              if (document.documentElement) document.documentElement.scrollTop = 0;
+              if (document.body) document.body.scrollTop = 0;
+              var rootEl = document.getElementById('root');
+              if (rootEl) rootEl.scrollTop = 0;
+            } catch (_) {}
+          };
+          resetToHeaderTop();
+          window.addEventListener('DOMContentLoaded', resetToHeaderTop, { once: true });
+          window.addEventListener('pageshow', resetToHeaderTop);
+        } catch (_) {}
+        var RELEASE_VERSION = '2026-11-23-pwa-v17';
+        window.__BN_CODE_RELEASE_VERSION = RELEASE_VERSION;
+        try {
+          localStorage.setItem('bn_code_release_version', RELEASE_VERSION);
+        } catch (_) {}
+
+        window.__deferredPWAInstallPrompt = null;
+        window.addEventListener('beforeinstallprompt', function (e) {
+          e.preventDefault();
+          window.__deferredPWAInstallPrompt = e;
+          window.dispatchEvent(new CustomEvent('pwa-install-available'));
+        });
+        window.addEventListener('appinstalled', function () {
+          window.__deferredPWAInstallPrompt = null;
+          window.dispatchEvent(new CustomEvent('pwa-installed'));
+        });
+        if ('serviceWorker' in navigator) {
+          var lastSwCheckAt = 0;
+          var triggerThrottledSwUpdate = function (reg) {
+            var now = Date.now();
+            if (now - lastSwCheckAt < 300000) return;
+            lastSwCheckAt = now;
+            reg.update().catch(function () {});
+          };
+          navigator.serviceWorker
+            .register('/sw.js', { scope: '/', updateViaCache: 'none' })
+            .then(function (reg) {
+              if (reg.waiting) {
+                reg.waiting.postMessage({ type: 'SKIP_WAITING' });
+              }
+              reg.addEventListener('updatefound', function () {
+                var newWorker = reg.installing;
+                if (newWorker) {
+                  newWorker.addEventListener('statechange', function () {
+                    if (newWorker.state === 'installed' && navigator.serviceWorker.controller) {
+                      newWorker.postMessage({ type: 'SKIP_WAITING' });
+                    }
+                  });
+                }
+              });
+              setTimeout(function () {
+                triggerThrottledSwUpdate(reg);
+              }, 4000);
+              document.addEventListener('visibilitychange', function () {
+                if (document.visibilityState === 'visible') {
+                  triggerThrottledSwUpdate(reg);
+                }
+              });
+            })
+            .catch(function () {});
+        }
+      })();
+    </script>
+
+    <!-- Google Fonts loaded asynchronously so they never block first paint -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+      media="print"
+      onload="this.media='all'"
+    />
+    <noscript>
+      <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    </noscript>
+  </head>
+  <body class="bg-slate-50 text-slate-900 font-sans antialiased selection:bg-orange-500 selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

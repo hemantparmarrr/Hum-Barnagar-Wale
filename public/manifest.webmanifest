@@ -1,0 +1,78 @@
+{
+  "id": "/",
+  "name": "हम बड़नगर वाले (Hum Barnagar Wale)",
+  "short_name": "बड़नगर वाले",
+  "description": "हम बड़नगर वाले — बड़नगर, जिला उज्जैन (म.प्र.) का आधिकारिक नागरिक सेवा एवं जनकल्याण ऐप",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "any",
+  "theme_color": "#1e3a8a",
+  "background_color": "#1e3a8a",
+  "lang": "hi-IN",
+  "dir": "ltr",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "वाहन समय सारणी (बस/ट्रेन)",
+      "short_name": "समय सारणी",
+      "url": "/transport",
+      "icons": [
+        {
+          "src": "/pwa-192x192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "रक्तदान सेवा",
+      "short_name": "रक्तदान",
+      "url": "/blood",
+      "icons": [
+        {
+          "src": "/pwa-192x192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "अस्पताल व जरूरी संपर्क",
+      "short_name": "संपर्क",
+      "url": "/contacts",
+      "icons": [
+        {
+          "src": "/pwa-192x192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ],
+  "version": "1.00.001"
+}
